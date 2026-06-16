@@ -11,26 +11,15 @@ class Produto:
         return self.__nome
 
     
-    @nome.setter
-    def nome(self, nome):
-        if not isinstance(nome, str):
-            print("O nome deve ser uma string.")
-        elif not nome.isalnum():
-            print("Nome inválido.")
-        else:
-            self.__nome = nome
-             
-    
+
     @property
     def preco(self):
         return f"R${self.__preco}"
 
-    @setter.preco
+    @preco.setter
     def preco(self, preco):
-        if not isinstance(preco, float):
-            print("O preço está incorreto.")
-        elif not nome.isalphanumeric():
-            print("Preço inválido.")
+        if preco <= 0:
+            print("Valor inválido.")
         else:
             self.__preco = preco
 
@@ -42,10 +31,8 @@ class Produto:
 
     @setter.quantidade
     def quantidade(self, quantidade):
-        if not isinstance(quantidade, int):
-            print("A quantidade informada está incorreta.")
-        elif not nome.isalphanumeric():
-            print("Quantidade inválida.")
+        if quantidade < 0:
+            print("Valor inválido")
         else:
             self.__preco = preco
             
