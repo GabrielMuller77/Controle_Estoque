@@ -1,0 +1,17 @@
+{
+    "Xbox 360": {
+        "Nome": "Xbox 360",
+        "Preço": 1200.0,
+        "Estoque": 8
+    },
+    "Celular": {
+        "Nome": "Celular",
+        "Preço": 5000.0,
+        "Estoque": 1000
+    },
+    "Geladeira": {
+        "Nome": "Geladeira",
+        "Preço": 3000.0,
+        "Estoque": 20
+    }
+}

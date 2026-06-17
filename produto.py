@@ -10,11 +10,10 @@ class Produto:
     def nome(self):
         return self.__nome
 
-    
 
     @property
     def preco(self):
-        return f"R${self.__preco}"
+        return self.__preco
 
     @preco.setter
     def preco(self, preco):
@@ -29,10 +28,15 @@ class Produto:
         return(self.__quantidade)
     
 
-    @setter.quantidade
+    @quantidade.setter
     def quantidade(self, quantidade):
         if quantidade < 0:
             print("Valor inválido")
         else:
-            self.__preco = preco
+            self.__quantidade = quantidade
+
+    
+    
+    def __str__(self):
+        return f"Nome: {self.__nome} | Preço: R${self.preco:.2f} | Quantidade: {self.__quantidade}"
             

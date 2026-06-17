@@ -1,4 +1,4 @@
-def opcoes(self):
+def opcoes():
     print("Sistema de Estoque".center(20))
     print("1 - Cadastrar produto:")
     print("2 - Listar produtos:")
