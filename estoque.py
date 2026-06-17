@@ -26,7 +26,14 @@ class Estoque:
 
     
     def alterar_estoque(self, nome, quantidade):
-        if nome in self.__produtos["Nome"]:
-            self.__produtos["Nome"].set_quantidade(quantidade)
+        if nome in self.__produtos[nome]:
+            self.__produtos[nome].set_quantidade(quantidade)
+        else:
+            print("Produto não encontrado.")
+
+    
+    def excluir_produto(self, nome):
+        if nome in self.__produtos[nome]:
+            self.__produtos.pop(nome)
         else:
             print("Produto não encontrado.")
