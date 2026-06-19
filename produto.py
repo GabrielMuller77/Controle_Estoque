@@ -4,6 +4,7 @@ class Produto:
         self.__nome = nome
         self.__preco = preco
         self.__quantidade = quantidade
+        self.__valor_estoque = quantidade * preco
 
     
     @property
@@ -35,8 +36,12 @@ class Produto:
         else:
             self.__quantidade = quantidade
 
+    @property
+    def valor_estoque(self):
+        return self.__valor_estoque
+
     
     
     def __str__(self):
-        return f"Nome: {self.__nome} | Preço: R${self.preco:.2f} | Quantidade: {self.__quantidade}"
+        return f"Nome: {self.__nome} | Preço: R${self.preco:.2f} | Quantidade: {self.__quantidade} | Valor Estoque: R${self.__valor_estoque:.2f}"
             

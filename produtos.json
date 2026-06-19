@@ -2,16 +2,19 @@
     "Xbox 360": {
         "Nome": "Xbox 360",
         "Preço": 1200.0,
-        "Estoque": 8
+        "Estoque": 8,
+        "Valor Estoque": 9600.0
     },
-    "Celular": {
-        "Nome": "Celular",
-        "Preço": 5000.0,
-        "Estoque": 1000
+    "Iphone 17": {
+        "Nome": "Iphone 17",
+        "Preço": 8000.0,
+        "Estoque": 30,
+        "Valor Estoque": 240000.0
     },
-    "Geladeira": {
-        "Nome": "Geladeira",
-        "Preço": 3000.0,
-        "Estoque": 20
+    "Notebook": {
+        "Nome": "Notebook",
+        "Preço": 6000.0,
+        "Estoque": 50,
+        "Valor Estoque": 300000.0
     }
 }
