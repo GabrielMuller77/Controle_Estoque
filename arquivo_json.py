@@ -21,7 +21,7 @@ def carregar():
         with open("produtos.json", "r", encoding='utf-8') as arquivo:
             produtos = json.load(arquivo)
             for nome, info in produtos.items():
-                novo_produto = produto.Produto(info["Nome"], info["Preço"], info["Estoque"], info["Valor Estoque"])
+                novo_produto = produto.Produto(info["Nome"], info["Preço"], info["Estoque"])
                 estoque[nome] = novo_produto
             return estoque
     except FileNotFoundError:

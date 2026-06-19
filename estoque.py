@@ -14,8 +14,8 @@ class Estoque:
 
 
     def listar_produtos(self):
-        for produto in self.__produtos.values():
-            print(produto)
+        for item in self.__produtos.values():
+            print(item)
 
 
     def buscar_produto(self, nome):

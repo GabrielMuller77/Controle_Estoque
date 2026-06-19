@@ -18,7 +18,10 @@ def main():
             except ValueError:
                 print("Valor inválido.")
                 continue
-            quantidade = int(input("Quantidade: "))
+            try:
+                quantidade = int(input("Quantidade: "))
+            except ValueError:
+                print("Valor inválido")
             e.cadastrar_produto(nome, preco, quantidade)
             arquivo_json.salvar(e.get_produtos())
         elif opcao == "2":
@@ -27,14 +30,19 @@ def main():
             nome = input("Qual produto deseja buscar: ")
             e.buscar_produto(nome)
         elif opcao == "4":
-            nome = input("Qual produto deseja alterar o estoque: ")
+            nome = input("Qual produto deseja atualizar o estoque: ")
             if not validadores.validar_produto(nome):
                 continue
-            quantidade = int(input("Nova quantidade: "))
+            try:
+                quantidade = int(input("Quanto de estoque deseja atualizar: "))
+            except ValueError:
+                print("Valor inválido")
             e.alterar_estoque(nome, quantidade)
+            arquivo_json.salvar(e.get_produtos())
         elif opcao == "5":
             nome = input("Qual produto deseja excluir: ")
             e.excluir_produto(nome)
+            arquivo_json.salvar(e.get_produtos())
         elif opcao == "6":
             print("Saindo...")
             break
